@@ -325,9 +325,9 @@
       "error": "Latest tag could not be read. Do not treat missing data as zero CVEs.",
       "image": "source-minimal",
       "last_attempt": {
-        "finished_at": "2026-12-11T21:52:20.050133+00:00",
+        "finished_at": "2026-12-12T11:47:58.582961+00:00",
         "status": "blocked",
-        "url": "https://github.com/rootloom/base-images/releases/tag/source-source-minimal-48879217533-1"
+        "url": "https://github.com/rootloom/base-images/releases/tag/source-source-minimal-48968179613-1"
       },
       "platforms": {},
       "registry": "ghcr.io/rootloom/source-minimal",
