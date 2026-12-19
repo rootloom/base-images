@@ -11,8 +11,8 @@ Registry verification does not prove that an image has no CVEs.
 | debian-slim | arm64 | registry-verified; scan &gt;48h old | 0 | 43 | 58 | 60 | 1 | 2026-10-10T14:43:46.850333+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-debian-slim-38060528323-1) |
 | ubi-minimal | amd64 | registry-verified; scan &gt;48h old | 0 | 12 | 102 | 75 | 0 | 2026-10-10T14:43:46.701539+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-ubi-minimal-38060528323-1) |
 | ubi-minimal | arm64 | registry-verified; scan &gt;48h old | 0 | 12 | 104 | 77 | 0 | 2026-10-10T14:43:46.701539+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-ubi-minimal-38060528323-1) |
-| alpine | amd64 | unverified | ? | ? | ? | ? | ? | ? | unavailable |
-| alpine | arm64 | unverified | ? | ? | ? | ? | ? | ? | unavailable |
+| alpine | amd64 | registry-verified; scan &gt;48h old | 0 | 0 | 0 | 0 | 0 | 2026-10-10T14:45:04.622324+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-alpine-38060528323-1) |
+| alpine | arm64 | registry-verified; scan &gt;48h old | 0 | 0 | 0 | 0 | 0 | 2026-10-10T14:45:04.622324+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-alpine-38060528323-1) |
 | ubuntu | amd64 | registry-verified; scan &gt;48h old | 0 | 0 | 9 | 4 | 0 | 2026-10-10T14:46:13.465784+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-ubuntu-38060528323-1) |
 | ubuntu | arm64 | registry-verified; scan &gt;48h old | 0 | 0 | 9 | 4 | 0 | 2026-10-10T14:46:13.465784+00:00 | [reports](https://github.com/rootloom/base-images/releases/tag/standard-ubuntu-38060528323-1) |
 | rocky-minimal | amd64 | unverified | ? | ? | ? | ? | ? | ? | unavailable |
@@ -53,8 +53,13 @@ Reports cover known vulnerabilities at scan time. Older digests are not rescanne
 ### alpine
 
 - Live index digest: `sha256:e4a5bdc7ffdd0de4c2282998741b0dd4052679b7eca31bffa94177df0dda7423`
+- Source commit: `401afc1204c0a930e2562a677d3eab242396d330`
+- Scanner: Trivy `0.75.0`
+- Public SBOMs, CVE reports, and checksums: [evidence](https://github.com/rootloom/base-images/releases/tag/standard-alpine-38060528323-1)
+- Upstream: `alpine:3.24@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6`
+- amd64 digest: `sha256:961a8c735c2911350819ef927103b98c69af1b21a0b5012045c1665f2152483b`
+- arm64 digest: `sha256:ac1ebc1606fbe65206667665fe4ba6cfda89b70c5854b69301784aa0221b95df`
 - Last attempt qualification: passed, 2026-10-10T22:30:51.024823+00:00. [Evidence](https://github.com/rootloom/base-images/releases/tag/standard-alpine-38091536242-1)
-- Matching public scan evidence could not be verified. CVE counts are unknown.
 
 ### ubuntu
 

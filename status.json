@@ -155,7 +155,7 @@
       "version_tag": "standard-38060528323-1"
     },
     {
-      "error": "Matching public scan evidence could not be verified. CVE counts are unknown.",
+      "evidence_url": "https://github.com/rootloom/base-images/releases/tag/standard-alpine-38060528323-1",
       "image": "alpine",
       "last_attempt": {
         "finished_at": "2026-10-10T22:30:51.024823+00:00",
@@ -163,9 +163,73 @@
         "url": "https://github.com/rootloom/base-images/releases/tag/standard-alpine-38091536242-1"
       },
       "latest_digest": "sha256:e4a5bdc7ffdd0de4c2282998741b0dd4052679b7eca31bffa94177df0dda7423",
-      "platforms": {},
+      "platforms": {
+        "amd64": {
+          "digest": "sha256:961a8c735c2911350819ef927103b98c69af1b21a0b5012045c1665f2152483b",
+          "fixable_high_critical": 0,
+          "os": {
+            "Family": "alpine",
+            "Name": "3.24.2"
+          },
+          "package_count": null,
+          "report_url": "https://github.com/rootloom/base-images/releases/download/standard-alpine-38060528323-1/amd64.cve.json",
+          "severity_counts": {
+            "CRITICAL": 0,
+            "HIGH": 0,
+            "LOW": 0,
+            "MEDIUM": 0,
+            "UNKNOWN": 0
+          },
+          "size_bytes": null
+        },
+        "arm64": {
+          "digest": "sha256:ac1ebc1606fbe65206667665fe4ba6cfda89b70c5854b69301784aa0221b95df",
+          "fixable_high_critical": 0,
+          "os": {
+            "Family": "alpine",
+            "Name": "3.24.2"
+          },
+          "package_count": null,
+          "report_url": "https://github.com/rootloom/base-images/releases/download/standard-alpine-38060528323-1/arm64.cve.json",
+          "severity_counts": {
+            "CRITICAL": 0,
+            "HIGH": 0,
+            "LOW": 0,
+            "MEDIUM": 0,
+            "UNKNOWN": 0
+          },
+          "size_bytes": null
+        }
+      },
+      "promotion_confirmed": false,
       "registry": "ghcr.io/rootloom/alpine",
-      "state": "unverified"
+      "scan_finished_at": "2026-10-10T14:45:04.622324+00:00",
+      "scan_stale": true,
+      "scanner": {
+        "actual_version": "Version: 0.75.0",
+        "database": {
+          "DownloadedAt": "2026-10-10T14:44:49.920603274Z",
+          "NextUpdate": "2026-10-11T12:33:35.352381125Z",
+          "UpdatedAt": "2026-10-10T12:33:35.352381306Z",
+          "Version": 2
+        },
+        "database_repository": "mirror.gcr.io/aquasec/trivy-db:2,ghcr.io/aquasecurity/trivy-db:2",
+        "database_sha256": "56e17f3bd7565b1e6d865fbd2b7d98b99e83315883c0afa50c24e6f676248ad5",
+        "name": "Trivy",
+        "version": "0.75.0"
+      },
+      "source_commit": "401afc1204c0a930e2562a677d3eab242396d330",
+      "state": "registry-verified",
+      "supported_version_tag": "3.24",
+      "upstream": {
+        "digest": "sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6",
+        "platforms": {
+          "amd64": "sha256:d56c381f961d307a21b3ca004cf1e3910f106644aefb1f43e654c8a56c4fd395",
+          "arm64": "sha256:260479a1cfaf304c4c20da7f8405d3ce313513dcd534bb743257bdd2fe0f3e2d"
+        },
+        "reference": "alpine:3.24"
+      },
+      "version_tag": "standard-38060528323-1"
     },
     {
       "evidence_url": "https://github.com/rootloom/base-images/releases/tag/standard-ubuntu-38060528323-1",
