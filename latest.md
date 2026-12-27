@@ -81,6 +81,6 @@ Reports cover known vulnerabilities at scan time. Older digests are not rescanne
 ### source-minimal
 
 - Live index digest: `unknown`
-- Last attempt qualification: blocked, 2026-12-26T17:28:15.871674+00:00. [Evidence](https://github.com/rootloom/base-images/releases/tag/source-source-minimal-51982514635-1)
+- Last attempt qualification: blocked, 2026-12-27T14:35:57.401796+00:00. [Evidence](https://github.com/rootloom/base-images/releases/tag/source-source-minimal-52121060276-1)
 - Latest tag could not be read. Do not treat missing data as zero CVEs.
 - Coverage: NVD-CPE component matching only; not distribution advisory coverage
